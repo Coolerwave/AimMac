@@ -1,5 +1,9 @@
 # Ping Pong
 
+![Built with Grok](https://img.shields.io/badge/built%20with-Grok-black)
+
+Built with Claude and Grok.
+
 A one-page table tennis game for the browser, made to show off [AimMac](https://github.com/Coolerwave/AimMac). Your iPhone, Apple Watch or Android phone is the paddle: AimMac moves the Mac cursor where you aim, and the game follows the cursor.
 
 **Play it here:** https://coolerwave.github.io/AimMac/PingPong/
